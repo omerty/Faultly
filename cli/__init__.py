@@ -1,0 +1,1 @@
+# Faultly CLI
